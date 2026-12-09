@@ -194,3 +194,5 @@ Pas encore pris en charge : les autres moteurs de volets (Blinds1), les
 carillons, les thermostats, Lighting4 (PT2262), les compteurs Linky / TIC
 Cartelectronic et les modèles 868 MHz. Dites-nous ce qui vous manque sur le
 [forum Gladys](https://community.gladysassistant.com/).
+
+RFXCOM et son logo sont des marques de RFXCOM. Cette intégration est non officielle, sans lien avec RFXCOM ni approuvée par RFXCOM.

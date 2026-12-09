@@ -31,5 +31,6 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-RFXCOM and RFXtrx are trademarks of RFXCOM. This project is not affiliated
-with RFXCOM.
+RFXtrx is a trademark of RFXCOM.
+
+RFXCOM and its logo are trademarks of RFXCOM. This integration is unofficial and is not affiliated with, endorsed or sponsored by RFXCOM.

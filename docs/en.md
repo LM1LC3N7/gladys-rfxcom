@@ -187,3 +187,5 @@ Radio orders are never confirmed by the receiver: Gladys shows what was sent.
 Not supported yet: other shutter motors (Blinds1), chimes, thermostats,
 Lighting4 (PT2262), Linky / Cartelectronic TIC meters and the 868 MHz models.
 Tell us what you miss on the [Gladys forum](https://community.gladysassistant.com/).
+
+RFXCOM and its logo are trademarks of RFXCOM. This integration is unofficial and is not affiliated with, endorsed or sponsored by RFXCOM.

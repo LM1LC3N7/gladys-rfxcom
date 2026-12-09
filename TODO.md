@@ -69,3 +69,4 @@ No dedicated topic for this integration. Once the 10 integrations claimed on
   confirmed by receivers: the state shown is the one sent.
 - A remote heard with the address of a declared actuator moves its state
   (the user's own wall switch drives the same plug).
+- Logo (2026-12-09): official, rfxcom.com header (assets/img/logo-light.png, light-theme version on the white card); terms (nl/algemene-voorwaarden) have no logo clause; owner RFXCOM read in the footer (© 2026 RFXCOM, Eindhoven). Cover card moved to northeast so it does not hide the title. Old THIRD_PARTY sentence reduced to RFXtrx.

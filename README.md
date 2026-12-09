@@ -7,7 +7,7 @@ RFXtrx stays on a machine of the LAN and is reached over TCP through ser2net
 or serial access. Sensors, detectors and remotes heard on the air go to the
 Discovery tab; the receivers the RFXtrx drives (Chacon DiO, X10, Blyss,
 LightwaveRF, Somfy RTS…) are declared or paired from the configuration.
-Unofficial, not affiliated with RFXCOM.
+RFXCOM and its logo are trademarks of RFXCOM. This integration is unofficial and is not affiliated with, endorsed or sponsored by RFXCOM.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
